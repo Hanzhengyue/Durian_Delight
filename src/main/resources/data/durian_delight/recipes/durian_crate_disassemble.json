@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "durian",
+  "ingredients": [
+    {
+      "item": "durian_delight:durian_crate"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "item": "durian_delight:durian_fruit"
+  }
+}

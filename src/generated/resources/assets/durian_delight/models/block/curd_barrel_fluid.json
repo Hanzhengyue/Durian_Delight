@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "durian_delight:block/curd_barrel_fluid"
+  }
+}

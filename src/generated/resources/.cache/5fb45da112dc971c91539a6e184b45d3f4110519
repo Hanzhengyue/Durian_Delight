@@ -1,0 +1,23 @@
+// 1.20.1	2026-12-30T14:46:18.1939852	Tags for minecraft:item mod id durian_delight
+e3e3a9404350307c3307ee4124d6d6740ebba6a8 data/durian_delight/tags/items/durian_logs.json
+d6e1da038d5ba8511e945ec2278c4a577c5fb6fb data/minecraft/tags/items/breaks_decorated_pots.json
+4f79a400f2c349caaae40d6e1dbddfc5328209bd data/minecraft/tags/items/buttons.json
+cfdafd480446d3790946008a74dc2bd578d4eb54 data/minecraft/tags/items/doors.json
+cf75efc3d48fa426019158a17496e5ff6130de0c data/minecraft/tags/items/fences.json
+d70dd7eaaa28ebb3f5f35af921ad2b5c7465ec57 data/minecraft/tags/items/fence_gates.json
+205af5dc88f9b3289e2779f5731d4dbf26d7b1ee data/minecraft/tags/items/leaves.json
+e3e3a9404350307c3307ee4124d6d6740ebba6a8 data/minecraft/tags/items/logs_that_burn.json
+102f84f01d4a4728c21e7ca0b757fd779302207b data/minecraft/tags/items/planks.json
+3d029c61bb666f80d8468ef24e16728c40e0c04b data/minecraft/tags/items/slabs.json
+d697d8039cbfa02a4e59f381aa6b922e1c3eb6f5 data/minecraft/tags/items/stairs.json
+d6e1da038d5ba8511e945ec2278c4a577c5fb6fb data/minecraft/tags/items/swords.json
+d6e1da038d5ba8511e945ec2278c4a577c5fb6fb data/minecraft/tags/items/tools.json
+d20461111232bf9583bfd2e5882a17bb644d19b3 data/minecraft/tags/items/trapdoors.json
+d6e1da038d5ba8511e945ec2278c4a577c5fb6fb data/minecraft/tags/items/trim_templates.json
+4f79a400f2c349caaae40d6e1dbddfc5328209bd data/minecraft/tags/items/wooden_buttons.json
+cfdafd480446d3790946008a74dc2bd578d4eb54 data/minecraft/tags/items/wooden_doors.json
+cf75efc3d48fa426019158a17496e5ff6130de0c data/minecraft/tags/items/wooden_fences.json
+789c78a84bdff80781f8312166ee5aa4f6baba77 data/minecraft/tags/items/wooden_pressure_plates.json
+3d029c61bb666f80d8468ef24e16728c40e0c04b data/minecraft/tags/items/wooden_slabs.json
+d697d8039cbfa02a4e59f381aa6b922e1c3eb6f5 data/minecraft/tags/items/wooden_stairs.json
+d20461111232bf9583bfd2e5882a17bb644d19b3 data/minecraft/tags/items/wooden_trapdoors.json

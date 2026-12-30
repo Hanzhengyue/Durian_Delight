@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "durian_delight:block/durian_planks_slab"
+    },
+    "type=double": {
+      "model": "durian_delight:block/durian_planks"
+    },
+    "type=top": {
+      "model": "durian_delight:block/durian_planks_slab_top"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "slices=1": { "model": "durian_delight:block/durian_pizza_slice1" },
+    "slices=2": { "model": "durian_delight:block/durian_pizza_slice2" },
+    "slices=3": { "model": "durian_delight:block/durian_pizza_slice3" },
+    "slices=4": { "model": "durian_delight:block/durian_pizza_slice4" }
+  }
+}

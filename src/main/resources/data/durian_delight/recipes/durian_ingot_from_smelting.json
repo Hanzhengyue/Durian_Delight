@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 450,
+  "experience": 7,
+  "ingredient": {
+    "item": "durian_delight:raw_durian_ingot"
+  },
+  "result": "durian_delight:durian_ingot"
+}

@@ -1,0 +1,5 @@
+// 1.20.1	2026-12-30T11:17:07.9646396	Registries
+4353708eaaff40a06cb184a54ed034424f09a468 data/durian_delight/forge/biome_modifier/add_mega_durian_tree.json
+51b57a5745817957daebf1a929802353c765879e data/durian_delight/worldgen/configured_feature/durian_tree.json
+715987c8abe0910f7d9c4f3152bf3afcf1ea0cf3 data/durian_delight/worldgen/configured_feature/mega_durian_tree.json
+0e0bfbbec8dfcbf19a1bb0312ed5c3b63894d259 data/durian_delight/worldgen/placed_feature/mega_durian_tree_placed.json

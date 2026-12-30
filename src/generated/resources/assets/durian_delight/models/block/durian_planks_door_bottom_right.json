@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right",
+  "textures": {
+    "bottom": "durian_delight:block/durian_planks_door_bottom",
+    "top": "durian_delight:block/durian_planks_door_top"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "facing=north,has_item=false": { "model":"durian_delight:block/drying_rack" },
+    "facing=east,has_item=false":  { "model": "durian_delight:block/drying_rack", "y": 90 },
+    "facing=south,has_item=false": { "model": "durian_delight:block/drying_rack", "y": 180 },
+    "facing=west,has_item=false":  { "model": "durian_delight:block/drying_rack", "y": 270 },
+
+    "facing=north,has_item=true":  { "model": "durian_delight:block/drying_rack" },
+    "facing=east,has_item=true":   { "model": "durian_delight:block/drying_rack", "y": 90 },
+    "facing=south,has_item=true":  { "model": "durian_delight:block/drying_rack", "y": 180 },
+    "facing=west,has_item=true":   { "model": "durian_delight:block/drying_rack", "y": 270 }
+  }
+}

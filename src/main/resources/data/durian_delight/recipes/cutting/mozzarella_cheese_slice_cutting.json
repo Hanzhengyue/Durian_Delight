@@ -1,0 +1,23 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "durian_delight:mozzarella_cheese"
+    }
+  ],
+  "result": [
+    {
+      "count": 3,
+      "item": "durian_delight:mozzarella_cheese_slice"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:tool_action",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "forge:tools/knives"
+    }
+  ]
+}

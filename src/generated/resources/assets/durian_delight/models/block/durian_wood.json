@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "durian_delight:block/durian_log",
+    "side": "durian_delight:block/durian_log"
+  }
+}
