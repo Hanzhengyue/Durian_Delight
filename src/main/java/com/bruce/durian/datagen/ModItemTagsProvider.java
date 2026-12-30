@@ -73,6 +73,10 @@ public class ModItemTagsProvider extends ItemTagsProvider {
         tag(ItemTags.WOODEN_PRESSURE_PLATES)
                .add(Item.byBlock(ModBlocks.DURIAN_PLANKS_PRESSURE_PLATE.get()));
         copy(ModTags.Blocks.DURIAN_LOGS, ModTags.Items.DURIAN_LOGS);
+        tag(ItemTags.SIGNS)
+                .add(ModItems.DURIAN_SIGN.get());
+        tag(ItemTags.HANGING_SIGNS)
+                .add(ModItems.DURIAN_HANGING_SIGN.get());
 
 
     }

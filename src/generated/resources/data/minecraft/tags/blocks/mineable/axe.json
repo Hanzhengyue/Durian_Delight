@@ -13,6 +13,10 @@
     "durian_delight:durian_log",
     "durian_delight:durian_wood",
     "durian_delight:stripped_durian_log",
-    "durian_delight:stripped_durian_wood"
+    "durian_delight:stripped_durian_wood",
+    "durian_delight:durian_sign",
+    "durian_delight:durian_wall_sign",
+    "durian_delight:durian_hanging_sign",
+    "durian_delight:durian_wall_hanging_sign"
   ]
 }

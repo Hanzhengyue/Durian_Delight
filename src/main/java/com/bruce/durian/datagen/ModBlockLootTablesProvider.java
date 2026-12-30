@@ -45,6 +45,9 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.DURIAN_PLANKS_TRAPDOOR.get());
         dropSelf(ModBlocks.DURIAN_PLANKS_PRESSURE_PLATE.get());
         dropSelf(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get());
+        // 告示牌物品不是 BlockItem，dropSelf 会取到空气，这里直接指定掉落物品；墙面告示牌通过 lootFrom 共用该表
+        add(ModBlocks.DURIAN_SIGN.get(), block -> createSingleItemTable(ModItems.DURIAN_SIGN.get()));
+        add(ModBlocks.DURIAN_HANGING_SIGN.get(), block -> createSingleItemTable(ModItems.DURIAN_HANGING_SIGN.get()));
         add(ModBlocks.DURIAN_PLANKS_DOOR.get(),
                 block -> createDoorTable(ModBlocks.DURIAN_PLANKS_DOOR.get()));
         dropSelf(ModBlocks.WOOD_BARREL.get());

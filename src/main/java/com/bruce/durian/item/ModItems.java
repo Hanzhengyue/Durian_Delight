@@ -81,6 +81,20 @@ public class ModItems {
                     ModEntities.DURIAN_CHEST_BOAT::get,
                     new Item.Properties().stacksTo(1)
             ));
+
+    public static final RegistryObject<SignItem> DURIAN_SIGN =
+            ITEMS.register("durian_sign", () -> new SignItem(
+                    new Item.Properties().stacksTo(16),
+                    ModBlocks.DURIAN_SIGN.get(),
+                    ModBlocks.DURIAN_WALL_SIGN.get()
+            ));
+
+    public static final RegistryObject<HangingSignItem> DURIAN_HANGING_SIGN =
+            ITEMS.register("durian_hanging_sign", () -> new HangingSignItem(
+                    ModBlocks.DURIAN_HANGING_SIGN.get(),
+                    ModBlocks.DURIAN_WALL_HANGING_SIGN.get(),
+                    new Item.Properties().stacksTo(16)
+            ));
     //锻造模板
     public static final RegistryObject<SmithingTemplateItem> DURIAN_UPGRADE_SMITHING_TEMPLATE =
             ITEMS.register("durian_upgrade_smithing_template",

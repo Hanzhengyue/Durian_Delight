@@ -1,6 +1,7 @@
 package com.bruce.durian.client;
 
 import com.bruce.durian.DurianDelight;
+import com.bruce.durian.block.ModWoodTypes;
 import com.bruce.durian.block.entity.ModBlockEntities;
 import com.bruce.durian.client.renderer.BarrelRenderer;
 import com.bruce.durian.client.renderer.DryingRackRenderer;
@@ -12,6 +13,7 @@ import net.minecraft.client.gui.screens.MenuScreens;
 import net.minecraft.client.model.BoatModel;
 import net.minecraft.client.model.ChestBoatModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
+import net.minecraft.client.renderer.Sheets;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
 import net.minecraft.resources.ResourceLocation;
@@ -27,6 +29,8 @@ public class ClientEvents {
     public static void registerRenderers(EntityRenderersEvent.RegisterRenderers event) {
         event.registerBlockEntityRenderer(ModBlockEntities.DRYING_RACK.get(), DryingRackRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.BARREL.get(), BarrelRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.DURIAN_SIGN.get(), SignRenderer::new);
+        event.registerBlockEntityRenderer(ModBlockEntities.DURIAN_HANGING_SIGN.get(), HangingSignRenderer::new);
         event.registerEntityRenderer(ModEntities.DURIAN_BOAT.get(),
                 ctx -> new ModBoatRenderer(ctx, false));
         event.registerEntityRenderer(ModEntities.DURIAN_CHEST_BOAT.get(),
@@ -38,6 +42,7 @@ public class ClientEvents {
     public static void clientSetup(FMLClientSetupEvent event) {
         event.enqueueWork(() -> {
             MenuScreens.register(ModMenus.OVEN_MENU.get(), OvenScreen::new);
+            Sheets.addWoodType(ModWoodTypes.DURIAN);
         });
     }
 

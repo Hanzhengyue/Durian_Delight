@@ -51,6 +51,8 @@ public class ModItemModelsProvider extends ItemModelProvider {
         basicItem(ModItems.BAKED_COW_STOMACH.get());
         basicItem(ModItems.DURIAN_CHEST_BOAT.get());
         basicItem(ModItems.DURIAN_BOAT.get());
+        basicItem(ModItems.DURIAN_SIGN.get());
+        basicItem(ModItems.DURIAN_HANGING_SIGN.get());
     }
 
 

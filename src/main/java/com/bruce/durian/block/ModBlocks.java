@@ -5,8 +5,6 @@ import com.bruce.durian.block.custom.*;
 import com.bruce.durian.block.custom.BarrelBlock;
 import com.bruce.durian.item.ModItems;
 import com.bruce.durian.worldgen.tree.DurianTreeGrower;
-import net.minecraft.client.Minecraft;
-import net.minecraft.client.resources.model.Material;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
@@ -17,8 +15,6 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
-import org.apache.commons.compress.compressors.lz77support.LZ77Compressor;
-import vectorwing.farmersdelight.FarmersDelight;
 
 import java.util.function.Supplier;
 
@@ -80,6 +76,21 @@ public class ModBlocks {
     public static final RegistryObject<TrapDoorBlock> DURIAN_PLANKS_TRAPDOOR =
             registerBlocks("durian_planks_trapdoor",
                     ()->new TrapDoorBlock(BlockBehaviour.Properties.copy(Blocks.OAK_TRAPDOOR).noOcclusion(), BlockSetType.OAK));
+    //告示牌（不自动生成 BlockItem，物品由 ModItems 中的 SignItem / HangingSignItem 注册）
+    public static final RegistryObject<StandingSignBlock> DURIAN_SIGN =
+            BLOCKS.register("durian_sign",
+                    ()->new ModStandingSignBlock(BlockBehaviour.Properties.copy(Blocks.JUNGLE_SIGN), ModWoodTypes.DURIAN));
+    public static final RegistryObject<WallSignBlock> DURIAN_WALL_SIGN =
+            BLOCKS.register("durian_wall_sign",
+                    ()->new ModWallSignBlock(BlockBehaviour.Properties.copy(Blocks.JUNGLE_WALL_SIGN)
+                            .lootFrom(()->ModBlocks.DURIAN_SIGN.get()), ModWoodTypes.DURIAN));
+    public static final RegistryObject<CeilingHangingSignBlock> DURIAN_HANGING_SIGN =
+            BLOCKS.register("durian_hanging_sign",
+                    ()->new ModCeilingHangingSignBlock(BlockBehaviour.Properties.copy(Blocks.JUNGLE_HANGING_SIGN), ModWoodTypes.DURIAN));
+    public static final RegistryObject<WallHangingSignBlock> DURIAN_WALL_HANGING_SIGN =
+            BLOCKS.register("durian_wall_hanging_sign",
+                    ()->new ModWallHangingSignBlock(BlockBehaviour.Properties.copy(Blocks.JUNGLE_WALL_HANGING_SIGN)
+                            .lootFrom(()->ModBlocks.DURIAN_HANGING_SIGN.get()), ModWoodTypes.DURIAN));
 //食物
     public static final RegistryObject<Block> DURIAN_PIZZA_BLOCK =
         BLOCKS.register("durian_pizza_block", () -> new DurianPizzaBlock(BlockBehaviour.Properties.copy(Blocks.CAKE).noOcclusion().noLootTable()));

@@ -39,6 +39,8 @@ public class ModCreativeModeTabs {
                         pOutput.accept(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get());
                         pOutput.accept(ModBlocks.DURIAN_PLANKS_TRAPDOOR.get());
                         pOutput.accept(ModBlocks.DURIAN_PLANKS_PRESSURE_PLATE.get());
+                        pOutput.accept(ModItems.DURIAN_SIGN.get());
+                        pOutput.accept(ModItems.DURIAN_HANGING_SIGN.get());
                         pOutput.accept(ModItems.DURIAN_BOAT.get());
                         pOutput.accept(ModItems.DURIAN_CHEST_BOAT.get());
                         pOutput.accept(ModBlocks.DURIAN_TREE_SAPLING.get());

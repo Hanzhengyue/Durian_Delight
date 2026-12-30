@@ -1,17 +1,21 @@
-// 1.20.1	2026-12-30T14:46:18.1959856	Tags for minecraft:block mod id durian_delight
+// 1.20.1	2026-12-30T17:35:42.6627222	Tags for minecraft:block mod id durian_delight
 e3e3a9404350307c3307ee4124d6d6740ebba6a8 data/durian_delight/tags/blocks/durian_logs.json
 4f79a400f2c349caaae40d6e1dbddfc5328209bd data/minecraft/tags/blocks/buttons.json
+838e4ed08d792f00981a97682bd808f7ee15d7f3 data/minecraft/tags/blocks/ceiling_hanging_signs.json
 cfdafd480446d3790946008a74dc2bd578d4eb54 data/minecraft/tags/blocks/doors.json
 007f3e935267dd0c77e6866e0e4238df11428b0e data/minecraft/tags/blocks/fence_gates.json
 205af5dc88f9b3289e2779f5731d4dbf26d7b1ee data/minecraft/tags/blocks/leaves.json
 e3e3a9404350307c3307ee4124d6d6740ebba6a8 data/minecraft/tags/blocks/logs_that_burn.json
-fae1987c498056d783d0ca3dfbcf387b3177a515 data/minecraft/tags/blocks/mineable/axe.json
+b11f502a2569fbc420473d7d6b3d87439a66a7eb data/minecraft/tags/blocks/mineable/axe.json
 102f84f01d4a4728c21e7ca0b757fd779302207b data/minecraft/tags/blocks/planks.json
 789c78a84bdff80781f8312166ee5aa4f6baba77 data/minecraft/tags/blocks/pressure_plates.json
 3d029c61bb666f80d8468ef24e16728c40e0c04b data/minecraft/tags/blocks/slabs.json
 d697d8039cbfa02a4e59f381aa6b922e1c3eb6f5 data/minecraft/tags/blocks/stairs.json
+81f2e51dd5e3fa95c29a4386f9c4cf73c1c4d447 data/minecraft/tags/blocks/standing_signs.json
 d20461111232bf9583bfd2e5882a17bb644d19b3 data/minecraft/tags/blocks/trapdoors.json
+c029cfc9e4220743eb3f0d3330a29e28fe2b8988 data/minecraft/tags/blocks/wall_hanging_signs.json
 789c78a84bdff80781f8312166ee5aa4f6baba77 data/minecraft/tags/blocks/wall_post_override.json
+942fc3f8995433673fdb11f03dacb1235e73c3d5 data/minecraft/tags/blocks/wall_signs.json
 4f79a400f2c349caaae40d6e1dbddfc5328209bd data/minecraft/tags/blocks/wooden_buttons.json
 cfdafd480446d3790946008a74dc2bd578d4eb54 data/minecraft/tags/blocks/wooden_doors.json
 cf75efc3d48fa426019158a17496e5ff6130de0c data/minecraft/tags/blocks/wooden_fences.json

@@ -29,6 +29,11 @@ public class ModBlockStateProvider extends BlockStateProvider {
         fenceGateBlock(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get(),blockTexture(ModBlocks.DURIAN_PLANKS.get()));
         doorBlock(ModBlocks.DURIAN_PLANKS_DOOR.get(),modLoc("block/durian_planks_door_bottom"),modLoc("block/durian_planks_door_top"));
         trapdoorBlockWithRenderType(ModBlocks.DURIAN_PLANKS_TRAPDOOR.get(),modLoc("block/durian_planks_trapdoor"), true,"cutout");
+        //告示牌：模型只带粒子纹理，方块实体由 SignRenderer / HangingSignRenderer 渲染
+        signBlock(ModBlocks.DURIAN_SIGN.get(), ModBlocks.DURIAN_WALL_SIGN.get(), blockTexture(ModBlocks.DURIAN_PLANKS.get()));
+        ModelFile hangingSignModel = models().sign("durian_hanging_sign", modLoc("block/stripped_durian_log"));
+        simpleBlock(ModBlocks.DURIAN_HANGING_SIGN.get(), hangingSignModel);
+        simpleBlock(ModBlocks.DURIAN_WALL_HANGING_SIGN.get(), hangingSignModel);
         simpleBlock(ModBlocks.DURIAN_TREE_SAPLING.get(),models().cross("durian_tree_sapling",modLoc("block/durian_tree_sapling")).renderType("cutout"));
         blockItem(ModBlocks.DURIAN_PLANKS_STAIRS);
         blockItem(ModBlocks.DURIAN_PLANKS_SLAB);

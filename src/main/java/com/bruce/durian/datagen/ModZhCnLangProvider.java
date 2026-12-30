@@ -60,6 +60,8 @@ public class ModZhCnLangProvider extends LanguageProvider {
         add(ModItems.MOZZARELLA_CHEESE_SLICE.get(),   "马苏里拉芝士片");
         add(ModItems.DRIED_CURD.get(), "脱水凝乳" );
         add(ModBlocks.OVEN.get(),  "烤炉");
+        add(ModItems.DURIAN_SIGN.get(), "榴莲木告示牌");
+        add(ModItems.DURIAN_HANGING_SIGN.get(), "榴莲木悬挂式告示牌");
         add(ModItems.DURIAN_CHEST_BOAT.get(), "榴莲木箱船");
         add(ModItems.DURIAN_BOAT.get(), "榴莲木船");
         add(ModEntities.DURIAN_BOAT.get(),"榴莲木船");

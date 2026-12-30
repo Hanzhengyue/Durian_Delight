@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-30T13:09:17.1620138	Item Models: durian_delight
+// 1.20.1	2026-12-30T17:35:42.6637221	Item Models: durian_delight
 c589af0e39cd08c6fb0f7f0d5c2f7ea4fb409dd4 assets/durian_delight/models/item/baked_cow_stomach.json
 d8219bcbd625a75f7c98cf6b1ec749e850c29dde assets/durian_delight/models/item/baked_durian_flesh.json
 7c15dffd2bfa1258172a6ffd879b6010db20d015 assets/durian_delight/models/item/cheesecloth.json
@@ -10,6 +10,7 @@ d2ffdb7519e9612d30274e6db8e6d409b8081cba assets/durian_delight/models/item/duria
 58b68d077e3f4314318335322652e0323c104690 assets/durian_delight/models/item/durian_chest_boat.json
 e915fa67e67db5e3781bbb3278383bb695cdd143 assets/durian_delight/models/item/durian_flesh.json
 2e949662f60029fe0dac93c3737c852d36cd4950 assets/durian_delight/models/item/durian_fruit.json
+221700b5c17185e8de981d86062b4b604fc1543c assets/durian_delight/models/item/durian_hanging_sign.json
 8dd4b5a3cd4d4b6ce763a096fefcf77908cc654d assets/durian_delight/models/item/durian_ingot.json
 5b05d903f985de9c5c0a451e6156a5ef530c0a8c assets/durian_delight/models/item/durian_knife.json
 4c127563dd71ae9bcc92ea041534ce62f8e58890 assets/durian_delight/models/item/durian_pastry.json
@@ -20,6 +21,7 @@ e7476ccfb1a715f4a168d4785ad6e6a1edb57b38 assets/durian_delight/models/item/duria
 8c08e47fe5bd39881c3ce5d3da5787ab9f439952 assets/durian_delight/models/item/durian_planks_fence.json
 156cb30c5035d83ed806e101ce8a26ea300d658f assets/durian_delight/models/item/durian_seed.json
 0d27644e40ad23e8187f3b9d6e83ee115a8ae802 assets/durian_delight/models/item/durian_shell.json
+0af974a8eb82f9e6323ec170e123b2a854351da6 assets/durian_delight/models/item/durian_sign.json
 d8da86f1bd6e3ec1fd1f5f96ed0d8c9ca7cc9ced assets/durian_delight/models/item/durian_sword.json
 5622ac59a92b64e87a496588822bc5e3e8ed88b7 assets/durian_delight/models/item/durian_tree_sapling.json
 25801129a11ea499211d7ea97e5f9f4a6a74ef09 assets/durian_delight/models/item/durian_upgrade_smithing_template.json

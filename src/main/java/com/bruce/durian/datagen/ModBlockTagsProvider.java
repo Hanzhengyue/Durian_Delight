@@ -42,7 +42,19 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.DURIAN_LOG.get())
                 .add(ModBlocks.DURIAN_WOOD.get())
                 .add(ModBlocks.STRIPPED_DURIAN_LOG.get())
-                .add(ModBlocks.STRIPPED_DURIAN_WOOD.get());
+                .add(ModBlocks.STRIPPED_DURIAN_WOOD.get())
+                .add(ModBlocks.DURIAN_SIGN.get())
+                .add(ModBlocks.DURIAN_WALL_SIGN.get())
+                .add(ModBlocks.DURIAN_HANGING_SIGN.get())
+                .add(ModBlocks.DURIAN_WALL_HANGING_SIGN.get());
+        tag(BlockTags.STANDING_SIGNS)
+                .add(ModBlocks.DURIAN_SIGN.get());
+        tag(BlockTags.WALL_SIGNS)
+                .add(ModBlocks.DURIAN_WALL_SIGN.get());
+        tag(BlockTags.CEILING_HANGING_SIGNS)
+                .add(ModBlocks.DURIAN_HANGING_SIGN.get());
+        tag(BlockTags.WALL_HANGING_SIGNS)
+                .add(ModBlocks.DURIAN_WALL_HANGING_SIGN.get());
         tag(BlockTags.BUTTONS)
                 .add(ModBlocks.DURIAN_PLANKS_BUTTON.get());
         tag(BlockTags.WOODEN_BUTTONS)

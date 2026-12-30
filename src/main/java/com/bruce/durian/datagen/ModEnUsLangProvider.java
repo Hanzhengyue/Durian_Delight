@@ -66,6 +66,8 @@ public class ModEnUsLangProvider extends LanguageProvider {
         add(ModEntities.DURIAN_CHEST_BOAT.get(),"Durian Chest Boat" );
 
         add(ModBlocks.OVEN.get(),  "Oven");
+        add(ModItems.DURIAN_SIGN.get(), "Durian Sign");
+        add(ModItems.DURIAN_HANGING_SIGN.get(), "Durian Hanging Sign");
         add("itemGroup.durian_delight_tab","Durian Delight");
         add("item.durian_delight.durian_upgrade_smithing_template.applies_to","Durian Upgrade Smithing Template");
         add("item.durian_delight.durian_upgrade_smithing_template.ingredients","Iron Equipment");
