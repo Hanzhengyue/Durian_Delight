@@ -1,0 +1,12 @@
+{
+  "names": {
+    "en_us": "Apple Jam",
+    "zh_cn": "苹果果酱"
+  },
+  "color": "#D28F46",
+  "portions": 4,
+  "jam_texture": "mixed_delight:block/jam/jam_apple",
+  "label_texture": "mixed_delight:block/jam/label_apple",
+  "bottle_texture": "mixed_delight:block/jam/jam_bottle",
+  "item_texture": "mixed_delight:item/jam/jam_bottle_apple"
+}

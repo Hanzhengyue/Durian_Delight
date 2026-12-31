@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-31T11:44:16.1362272	Item Models: mixed_delight
+// 1.20.1	2026-12-31T15:21:27.1604089	Item Models: mixed_delight
 58c12bf1893ce74278507b0de7f8d2d9f3dff6db assets/mixed_delight/models/item/baked_cow_stomach.json
 87b3cf78c6a6c9694c9d128304083d47f05f91bb assets/mixed_delight/models/item/baked_durian_flesh.json
 0cb02159cfbc5bf8eb646dd4dd430430b2083ca1 assets/mixed_delight/models/item/cheesecloth.json
@@ -26,6 +26,7 @@ bbad0e61a67703efd5af47ad2deadb695b89f963 assets/mixed_delight/models/item/durian
 1ae7614f620bdbb02c2dd61d33f60e38c6dd8e35 assets/mixed_delight/models/item/durian_tree_sapling.json
 9b6fc2b50b5bf1d51ec3185fb031a78bb33702de assets/mixed_delight/models/item/durian_upgrade_smithing_template.json
 cbd065071d745db53312945ac518182e20162b81 assets/mixed_delight/models/item/huge_durian_flesh.json
+b384e1596f2e7814d401331cb4b7a7ac74ce675d assets/mixed_delight/models/item/jam_bottle_apple.json
 1ed18b258a6bad4daece6dfec86c9fcc4cda62d2 assets/mixed_delight/models/item/jam_bottle_durian.json
 85259c9995148d6bd88544cd40a6c6c3d9fe91dc assets/mixed_delight/models/item/jam_bottle_empty.json
 09d7abf97e7b7229631a72c215a086a2d9c2157c assets/mixed_delight/models/item/mozzarella_cheese.json
@@ -34,4 +35,5 @@ cbd065071d745db53312945ac518182e20162b81 assets/mixed_delight/models/item/huge_d
 bf0fa1cd47b06a74b9e26f14f84e534865df261e assets/mixed_delight/models/item/raw_pizza_crust.json
 85e2b98a2daddb7afc3b336ed38e05ef2cb6e63c assets/mixed_delight/models/item/rennet_bottle.json
 e541cceef8982a15ea91b3c7f346eb58f9201004 assets/mixed_delight/models/item/spatula.json
+eeafd8b0eefaa189db5522e7ace48bb6f8e889c2 assets/mixed_delight/models/item/spatula_apple.json
 eeafd8b0eefaa189db5522e7ace48bb6f8e889c2 assets/mixed_delight/models/item/spatula_durian.json

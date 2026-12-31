@@ -36,9 +36,8 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.DURIAN_PLANKS_TRAPDOOR.get());
         dropSelf(ModBlocks.DURIAN_PLANKS_PRESSURE_PLATE.get());
         dropSelf(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get());
-        // 告示牌物品不是 BlockItem，dropSelf 会取到空气，这里直接指定掉落物品；墙面告示牌通过 lootFrom 共用该表
-        add(ModBlocks.DURIAN_SIGN.get(), block -> createSingleItemTable(ModItems.DURIAN_SIGN.get()));
-        add(ModBlocks.DURIAN_HANGING_SIGN.get(), block -> createSingleItemTable(ModItems.DURIAN_HANGING_SIGN.get()));
+        dropOther(ModBlocks.DURIAN_SIGN.get(), ModItems.DURIAN_SIGN.get());
+        dropOther(ModBlocks.DURIAN_HANGING_SIGN.get(), ModItems.DURIAN_HANGING_SIGN.get());
         add(ModBlocks.DURIAN_PLANKS_DOOR.get(),
                 block -> createDoorTable(ModBlocks.DURIAN_PLANKS_DOOR.get()));
         dropSelf(ModBlocks.WOOD_BARREL.get());
@@ -51,11 +50,9 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
         add(ModBlocks.DURIAN_LEAVES.get(),
                 createLeavesDrops(ModBlocks.DURIAN_LEAVES.get(),ModBlocks.DURIAN_TREE_SAPLING.get(),NORMAL_LEAVES_SAPLING_CHANCES));
         dropSelf(ModBlocks.DURIAN_TREE_SAPLING.get());
-        add(ModBlocks.RIPE_DURIAN_FRUIT_BLOCK.get(),
-                block -> createSingleItemTable(ModItems.DURIAN_FRUIT.get()));
+        dropOther(ModBlocks.RIPE_DURIAN_FRUIT_BLOCK.get(), ModItems.DURIAN_FRUIT.get());
         this.add(ModBlocks.DURIAN_FRUIT_BLOCK.get(), this::createDurianLootTable);
         dropSelf(ModBlocks.JAM_BOTTLE_EMPTY.get());
-        // 果酱瓶只有满瓶时破坏才掉落果酱瓶物品，舀过的只掉落空果酱瓶
         ModBlocks.JAM_BOTTLES.values().forEach(block ->
                 add(block.get(), b -> createJamBottleLootTable((JamBottleBlock) b)));
     }
@@ -78,12 +75,6 @@ public class ModBlockLootTablesProvider extends BlockLootSubProvider {
 
 
     private LootTable.Builder createDurianLootTable(Block block) {
-        // 1. 定义各个生长阶段的条件
-        LootItemCondition.Builder age1Condition = LootItemBlockStatePropertyCondition
-                .hasBlockStateProperties(block)
-                .setProperties(StatePropertiesPredicate.Builder.properties()
-                        .hasProperty(ModDurianBlock.AGE, 1));
-
         LootItemCondition.Builder age2Condition = LootItemBlockStatePropertyCondition
                 .hasBlockStateProperties(block)
                 .setProperties(StatePropertiesPredicate.Builder.properties()

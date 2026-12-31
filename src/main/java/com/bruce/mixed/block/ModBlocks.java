@@ -100,13 +100,16 @@ public class ModBlocks {
         BLOCKS.register("durian_pizza_block", () -> new DurianPizzaBlock(BlockBehaviour.Properties.copy(Blocks.CAKE).noOcclusion().noLootTable()));
 //果酱
     public static final RegistryObject<Block> JAM_BOTTLE_EMPTY =
-            BLOCKS.register("jam_bottle_empty", () -> new EmptyJamBottleBlock(BlockBehaviour.Properties.copy(Blocks.GLASS)
-                    .noOcclusion().isViewBlocking(((pState, pLevel, pPos) -> false))));
+            BLOCKS.register("jam_bottle_empty", () -> new EmptyJamBottleBlock(jamBottleProperties()));
     public static final Map<ResourceLocation, RegistryObject<JamBottleBlock>> JAM_BOTTLES = new LinkedHashMap<>();
     static {
         ModJams.JAMS.values().forEach(jam -> JAM_BOTTLES.put(jam.id(),
-                BLOCKS.register(jam.bottleBlockName(), () -> new JamBottleBlock(BlockBehaviour.Properties.copy(Blocks.GLASS)
-                        .noOcclusion().isViewBlocking(((pState, pLevel, pPos) -> false)), jam))));
+                BLOCKS.register(jam.bottleName(), () -> new JamBottleBlock(jamBottleProperties(), jam))));
+    }
+
+    private static BlockBehaviour.Properties jamBottleProperties() {
+        return BlockBehaviour.Properties.copy(Blocks.GLASS)
+                .noOcclusion().isViewBlocking((state, level, pos) -> false);
     }
 
 //注册器

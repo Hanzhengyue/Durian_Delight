@@ -1,9 +1,9 @@
-// 1.20.1	2026-12-30T17:46:10.83625	Tags for minecraft:item mod id mixed_delight
+// 1.20.1	2026-12-31T14:40:13.7174035	Tags for minecraft:item mod id mixed_delight
 be3cf3c9183bd68249187a78dd35e04355de3aa4 data/minecraft/tags/items/breaks_decorated_pots.json
 9fd09bd996e7727dad01c1dc6c2205ae47550e7a data/minecraft/tags/items/buttons.json
 4c6cf3ffd7a0021dc98693ef714c5639adcdcdda data/minecraft/tags/items/doors.json
 ddbc7ab2ba850b61e98d974c60fb86507fac91c3 data/minecraft/tags/items/fences.json
-9244ee116b8b313c87644455a33fd94f37623ef9 data/minecraft/tags/items/fence_gates.json
+6cb0abf63cc09e10bc802af914f345bccaa65409 data/minecraft/tags/items/fence_gates.json
 b633253e5ce4d947eb8cff631da4b5eff1ee7236 data/minecraft/tags/items/hanging_signs.json
 1f3261feff6a7674fa66e26b893cfdb218f226f8 data/minecraft/tags/items/leaves.json
 69d925eb118295965ef5e02814d3abd99505bfdb data/minecraft/tags/items/logs_that_burn.json

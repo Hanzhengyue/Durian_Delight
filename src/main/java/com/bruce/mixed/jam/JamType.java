@@ -21,6 +21,9 @@ public record JamType(
         ResourceLocation bottleTexture,
         ResourceLocation itemTexture
 ) {
+    public static final String EMPTY_BOTTLE_NAME = "jam_bottle_empty";
+    public static final String BOTTLE_MODEL_DIR = "block/jam/";
+
     public String namespace() {
         return id.getNamespace();
     }
@@ -29,16 +32,33 @@ public record JamType(
         return id.getPath();
     }
 
-    public String bottleBlockName() {
-        return "jam_bottle_" + path();
-    }
-
-    public String bottleItemName() {
+    /** 满瓶方块与果酱瓶物品共用的注册名：jam_bottle_&lt;name&gt; */
+    public String bottleName() {
         return "jam_bottle_" + path();
     }
 
     public String spatulaItemName() {
         return "spatula_" + path();
+    }
+
+    /** 用于语言文件的翻译键 */
+    public String translationKey() {
+        return "jam." + namespace() + "." + path();
+    }
+
+    /**
+     * 果酱瓶方块模型路径（不含命名空间）：
+     * remaining &lt;= 0 使用空瓶模型，remaining &gt;= portions 使用满瓶模型，
+     * 其余使用对应剩余份数的液面模型。
+     */
+    public String bottleModelPath(int remaining) {
+        if (remaining <= 0) {
+            return BOTTLE_MODEL_DIR + EMPTY_BOTTLE_NAME;
+        }
+        if (remaining >= portions) {
+            return BOTTLE_MODEL_DIR + bottleName();
+        }
+        return BOTTLE_MODEL_DIR + bottleName() + "_" + remaining;
     }
 
     /** 按语言代码取显示名，找不到时回退到 en_us，再回退到注册名 */
@@ -52,6 +72,6 @@ public record JamType(
     }
 
     public Component displayName() {
-        return Component.translatable("jam." + namespace() + "." + path());
+        return Component.translatable(translationKey());
     }
 }

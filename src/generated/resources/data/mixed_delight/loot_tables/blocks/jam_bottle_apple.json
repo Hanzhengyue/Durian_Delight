@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "block": "mixed_delight:jam_bottle_apple",
+              "condition": "minecraft:block_state_property",
+              "properties": {
+                "level": "4"
+              }
+            }
+          ],
+          "name": "mixed_delight:jam_bottle_apple"
+        },
+        {
+          "type": "minecraft:item",
+          "conditions": [
+            {
+              "condition": "minecraft:inverted",
+              "term": {
+                "block": "mixed_delight:jam_bottle_apple",
+                "condition": "minecraft:block_state_property",
+                "properties": {
+                  "level": "4"
+                }
+              }
+            }
+          ],
+          "name": "mixed_delight:jam_bottle_empty"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "mixed_delight:blocks/jam_bottle_apple"
+}

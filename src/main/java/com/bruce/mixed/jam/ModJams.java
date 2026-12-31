@@ -16,11 +16,9 @@ import java.net.URL;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Enumeration;
 import java.util.LinkedHashMap;
-import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 import java.util.jar.JarEntry;
@@ -87,7 +85,7 @@ public final class ModJams {
             return;
         }
         try (Stream<Path> files = Files.list(dir)) {
-            for (Path file : files.sorted().toList()) {
+            for (Path file : files.toList()) {
                 String fileName = file.getFileName().toString();
                 if (!fileName.endsWith(".json")) {
                     continue;
@@ -104,7 +102,6 @@ public final class ModJams {
         // 不关闭 getJarFile() 返回的共享 JarFile，避免影响其他读取方
         JarFile jar = connection.getJarFile();
         String prefix = JAM_DIR + "/";
-        List<JarEntry> entries = new ArrayList<>();
         Enumeration<JarEntry> e = jar.entries();
         while (e.hasMoreElements()) {
             JarEntry entry = e.nextElement();
@@ -112,14 +109,10 @@ public final class ModJams {
             if (entry.isDirectory() || !entryName.startsWith(prefix) || !entryName.endsWith(".json")) {
                 continue;
             }
-            if (entryName.substring(prefix.length()).contains("/")) {
+            String fileName = entryName.substring(prefix.length());
+            if (fileName.contains("/")) {
                 continue;
             }
-            entries.add(entry);
-        }
-        entries.sort((a, b) -> a.getName().compareTo(b.getName()));
-        for (JarEntry entry : entries) {
-            String fileName = entry.getName().substring(prefix.length());
             try (BufferedReader reader = new BufferedReader(new InputStreamReader(jar.getInputStream(entry), StandardCharsets.UTF_8))) {
                 raw.put(fileName, JsonParser.parseReader(reader).getAsJsonObject());
             }

@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-31T12:43:04.4738812	Loot Tables
+// 1.20.1	2026-12-31T15:21:27.1604089	Loot Tables
 170824c82d2c333884653eb176f6efe032a23dd5 data/mixed_delight/loot_tables/blocks/drying_rack.json
 0d25c8f8f95ef2686d3eccdade2037d4d3b9ed03 data/mixed_delight/loot_tables/blocks/durian_crate.json
 99fae2d55346ee60e3957e7a62796d5b02491f70 data/mixed_delight/loot_tables/blocks/durian_fruit_block.json
@@ -17,6 +17,7 @@ c0e0ec2300bf699c41f9734c37184a6c5d206efe data/mixed_delight/loot_tables/blocks/d
 dd7cc37089acbf32035499b02d4df590d94bfcbb data/mixed_delight/loot_tables/blocks/durian_sign.json
 6c250b599decb13bf5b7885bc2275bc75d660bd3 data/mixed_delight/loot_tables/blocks/durian_tree_sapling.json
 69b5614ea5ef8213e6f425015f031c27720b3e70 data/mixed_delight/loot_tables/blocks/durian_wood.json
+83a3dc27938c21c2074613b1b6b9af8afdf02b50 data/mixed_delight/loot_tables/blocks/jam_bottle_apple.json
 f02e99e432d5e90a1415b21d86ea6804ee47626e data/mixed_delight/loot_tables/blocks/jam_bottle_durian.json
 63bfe0e0fa7ac7b2050568283e985e6e09856693 data/mixed_delight/loot_tables/blocks/jam_bottle_empty.json
 a0f797895ceccea9f7e74ff0b1b97eb4c327598d data/mixed_delight/loot_tables/blocks/oven.json

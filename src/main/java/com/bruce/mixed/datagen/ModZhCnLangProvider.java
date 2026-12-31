@@ -66,7 +66,7 @@ public class ModZhCnLangProvider extends LanguageProvider {
         add(ModItems.SPATULA.get(), "抹刀");
         add(ModItems.JAM_BOTTLE_EMPTY.get(), "空果酱瓶");
         ModJams.JAMS.values().forEach(jam -> {
-            add("jam." + jam.namespace() + "." + jam.path(), jam.name("zh_cn"));
+            add(jam.translationKey(), jam.name("zh_cn"));
             add(ModItems.JAM_BOTTLE_ITEMS.get(jam.id()).get(), jam.name("zh_cn") + "瓶");
             add(ModItems.JAM_SPATULA_ITEMS.get(jam.id()).get(), jam.name("zh_cn") + "抹刀");
         });

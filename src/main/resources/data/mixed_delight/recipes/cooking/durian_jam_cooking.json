@@ -1,0 +1,29 @@
+{
+  "type": "farmersdelight:cooking",
+  "ingredients": [
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "item": "mixed_delight:jam_bottle_durian"
+  },
+  "container": {
+    "item": "mixed_delight:jam_bottle_empty"
+  },
+  "experience": 1.0,
+  "cookingtime": 200,
+  "recipe_book_tab": "meals"
+}

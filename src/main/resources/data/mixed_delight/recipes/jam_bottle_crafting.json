@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "forge:glass"
+    },
+    "X": {
+      "item": "minecraft:paper"
+    },
+    "Y":{
+     "tag": "minecraft:planks"
+   }
+  },
+  "pattern": [
+    "#Y#",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "item": "mixed_delight:jam_bottle_empty"
+  }
+}

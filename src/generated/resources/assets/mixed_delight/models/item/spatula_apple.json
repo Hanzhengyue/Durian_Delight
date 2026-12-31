@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "mixed_delight:item/spatula",
+    "layer1": "mixed_delight:item/spatula_jam"
+  }
+}

@@ -5,7 +5,6 @@ import com.bruce.mixed.entity.ModEntities;
 import com.bruce.mixed.item.custom.DriedCurdItem;
 import com.bruce.mixed.item.custom.DurianFruitItem;
 import com.bruce.mixed.item.custom.DurianPizzaItem;
-import com.bruce.mixed.item.custom.JamBottleItem;
 import com.bruce.mixed.item.custom.JamSpatulaItem;
 import com.bruce.mixed.item.custom.ModBoatItem;
 import com.bruce.mixed.item.custom.ShiftBlockItem;
@@ -128,19 +127,18 @@ public class ModItems {
     public static final RegistryObject<KnifeItem> DURIAN_KNIFE =
             ITEMS.register("durian_knife",()-> new KnifeItem(ModToolTIers.DURIAN_INGOT,0,-2.4f,new Item.Properties()));
 
-    //果酱 & 抹刀
+    //果酱
     public static final RegistryObject<Item> SPATULA =
             ITEMS.register("spatula", () -> new Item(new Item.Properties().stacksTo(1)));
     public static final RegistryObject<ShiftBlockItem> JAM_BOTTLE_EMPTY =
             ITEMS.register("jam_bottle_empty", () -> new ShiftBlockItem(ModBlocks.JAM_BOTTLE_EMPTY.get(), new Item.Properties()));
-    public static final Map<ResourceLocation, RegistryObject<JamBottleItem>> JAM_BOTTLE_ITEMS = new LinkedHashMap<>();
+    public static final Map<ResourceLocation, RegistryObject<ShiftBlockItem>> JAM_BOTTLE_ITEMS = new LinkedHashMap<>();
     public static final Map<ResourceLocation, RegistryObject<JamSpatulaItem>> JAM_SPATULA_ITEMS = new LinkedHashMap<>();
 
     static {
-        //每种果酱自动注册 果酱瓶物品 与 带果酱的抹刀物品
         ModJams.JAMS.values().forEach(jam -> {
-            JAM_BOTTLE_ITEMS.put(jam.id(), ITEMS.register(jam.bottleItemName(),
-                    () -> new JamBottleItem(ModBlocks.JAM_BOTTLES.get(jam.id()).get(), jam, new Item.Properties())));
+            JAM_BOTTLE_ITEMS.put(jam.id(), ITEMS.register(jam.bottleName(),
+                    () -> new ShiftBlockItem(ModBlocks.JAM_BOTTLES.get(jam.id()).get(), new Item.Properties())));
             JAM_SPATULA_ITEMS.put(jam.id(), ITEMS.register(jam.spatulaItemName(),
                     () -> new JamSpatulaItem(jam, new Item.Properties().stacksTo(1).food(ModFoods.JAM_SPATULA))));
         });

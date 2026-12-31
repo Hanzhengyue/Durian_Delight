@@ -92,9 +92,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
                 .add(ModBlocks.STRIPPED_DURIAN_WOOD.get());
         tag(BlockTags.LEAVES)
                 .add(ModBlocks.DURIAN_LEAVES.get());
-        tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                .add(ModBlocks.JAM_BOTTLE_EMPTY.get());
-        ModBlocks.JAM_BOTTLES.values().forEach(block -> tag(BlockTags.MINEABLE_WITH_PICKAXE).add(block.get()));
+        var pickaxeTag = tag(BlockTags.MINEABLE_WITH_PICKAXE).add(ModBlocks.JAM_BOTTLE_EMPTY.get());
+        ModBlocks.JAM_BOTTLES.values().forEach(block -> pickaxeTag.add(block.get()));
 
 
 

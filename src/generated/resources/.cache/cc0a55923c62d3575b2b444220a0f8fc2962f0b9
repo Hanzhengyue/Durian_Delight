@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-31T11:44:16.1352271	Tags for minecraft:block mod id mixed_delight
+// 1.20.1	2026-12-31T15:21:27.1594086	Tags for minecraft:block mod id mixed_delight
 9fd09bd996e7727dad01c1dc6c2205ae47550e7a data/minecraft/tags/blocks/buttons.json
 b633253e5ce4d947eb8cff631da4b5eff1ee7236 data/minecraft/tags/blocks/ceiling_hanging_signs.json
 4c6cf3ffd7a0021dc98693ef714c5639adcdcdda data/minecraft/tags/blocks/doors.json
@@ -6,7 +6,7 @@ b633253e5ce4d947eb8cff631da4b5eff1ee7236 data/minecraft/tags/blocks/ceiling_hang
 1f3261feff6a7674fa66e26b893cfdb218f226f8 data/minecraft/tags/blocks/leaves.json
 69d925eb118295965ef5e02814d3abd99505bfdb data/minecraft/tags/blocks/logs_that_burn.json
 f287c2729873768d60698464dc9c430ea3ad3801 data/minecraft/tags/blocks/mineable/axe.json
-59a45b7a7fdce70e40ae95b9a7a2ddabee58d545 data/minecraft/tags/blocks/mineable/pickaxe.json
+d95362313364b0d11cafad8ebd8e36b7ad6616cd data/minecraft/tags/blocks/mineable/pickaxe.json
 6b6b997506bcd7ab70fd053b2eeb41e9db535cf3 data/minecraft/tags/blocks/planks.json
 e9e38dd8058c393df28a599f5cc293b054690814 data/minecraft/tags/blocks/pressure_plates.json
 f5b7d1fec20f3be9ed328f8ff81af17e72c1e759 data/minecraft/tags/blocks/slabs.json

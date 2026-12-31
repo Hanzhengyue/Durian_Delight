@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mixed_delight:item/jam/jam_bottle_apple"
+  }
+}

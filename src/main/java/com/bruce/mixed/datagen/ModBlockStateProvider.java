@@ -4,8 +4,6 @@ import com.bruce.mixed.MixedDelight;
 import com.bruce.mixed.block.ModBlocks;
 import com.bruce.mixed.block.custom.JamBottleBlock;
 import com.bruce.mixed.jam.JamType;
-import com.bruce.mixed.jam.ModJams;
-import net.minecraft.core.Direction;
 import net.minecraft.data.PackOutput;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
@@ -13,7 +11,6 @@ import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraftforge.client.model.generators.ModelFile;
 import net.minecraftforge.common.data.ExistingFileHelper;
 import net.minecraftforge.client.model.generators.BlockStateProvider;
-import net.minecraftforge.client.model.generators.VariantBlockStateBuilder;
 import net.minecraftforge.registries.RegistryObject;
 
 public class ModBlockStateProvider extends BlockStateProvider {
@@ -32,7 +29,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
         fenceGateBlock(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get(),blockTexture(ModBlocks.DURIAN_PLANKS.get()));
         doorBlock(ModBlocks.DURIAN_PLANKS_DOOR.get(),modLoc("block/durian_planks_door_bottom"),modLoc("block/durian_planks_door_top"));
         trapdoorBlockWithRenderType(ModBlocks.DURIAN_PLANKS_TRAPDOOR.get(),modLoc("block/durian_planks_trapdoor"), true,"cutout");
-        //告示牌：模型只带粒子纹理，方块实体由 SignRenderer / HangingSignRenderer 渲染
         signBlock(ModBlocks.DURIAN_SIGN.get(), ModBlocks.DURIAN_WALL_SIGN.get(), blockTexture(ModBlocks.DURIAN_PLANKS.get()));
         ModelFile hangingSignModel = models().sign("durian_hanging_sign", modLoc("block/stripped_durian_log"));
         simpleBlock(ModBlocks.DURIAN_HANGING_SIGN.get(), hangingSignModel);
@@ -58,34 +54,12 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockItem(ModBlocks.DURIAN_LEAVES);
         simpleBlock(ModBlocks.CURD_BARREL_FLUID.get());
         simpleBlock(ModBlocks.CURD_BARREL_SOLID.get());
-        //果酱瓶：方块模型由 ModJamModelProvider 根据模板生成；空瓶使用手写模型 block/jam/jam_bottle_empty
-        //模型正面朝北，按 facing 做水平旋转（与熔炉/箱子一致：north=0, east=90, south=180, west=270）
         horizontalBlock(ModBlocks.JAM_BOTTLE_EMPTY.get(),
-                new ModelFile.UncheckedModelFile(modLoc("block/jam/jam_bottle_empty")));
+                new ModelFile.UncheckedModelFile(modLoc(JamType.BOTTLE_MODEL_DIR + JamType.EMPTY_BOTTLE_NAME)));
         ModBlocks.JAM_BOTTLES.forEach((id, block) -> {
             JamBottleBlock jamBlock = block.get();
-            JamType jam = jamBlock.getJam();
-            VariantBlockStateBuilder builder = getVariantBuilder(jamBlock);
-            for (Direction facing : Direction.Plane.HORIZONTAL) {
-                int rotationY = ((int) facing.toYRot() + 180) % 360;
-                for (int remaining = 0; remaining <= ModJams.MAX_PORTIONS; remaining++) {
-                    String modelName;
-                    if (remaining <= 0) {
-                        modelName = "block/jam/jam_bottle_empty";
-                    } else if (remaining >= jam.portions()) {
-                        modelName = "block/jam/" + jam.bottleBlockName();
-                    } else {
-                        modelName = "block/jam/" + jam.bottleBlockName() + "_" + remaining;
-                    }
-                    builder.partialState()
-                            .with(JamBottleBlock.FACING, facing)
-                            .with(JamBottleBlock.LEVEL, remaining)
-                            .modelForState()
-                            .modelFile(new ModelFile.UncheckedModelFile(modLoc(modelName)))
-                            .rotationY(rotationY)
-                            .addModel();
-                }
-            }
+            horizontalBlock(jamBlock, state -> new ModelFile.UncheckedModelFile(
+                    modLoc(jamBlock.getJam().bottleModelPath(state.getValue(JamBottleBlock.LEVEL)))));
         });
     }
 
@@ -94,11 +68,6 @@ public class ModBlockStateProvider extends BlockStateProvider {
     }
     private <T extends Block> void blockItem(RegistryObject<T> block, String append) {
         simpleBlockItem(block.get(), new ModelFile.UncheckedModelFile(MixedDelight.MOD_ID + ":block/" + block.getId().getPath() + append));
-    }
-    private <T extends Block> void simpleBlockWithoutBlockModel (RegistryObject<T> block) {
-        ResourceLocation model =modLoc("block/" + block.getId().getPath());
-        simpleBlockItem(block.get(), models().getExistingFile(model));
-        simpleBlock(block.get(), models().getExistingFile(model));
     }
 
 }

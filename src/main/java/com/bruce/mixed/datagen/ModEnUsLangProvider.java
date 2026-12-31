@@ -72,7 +72,7 @@ public class ModEnUsLangProvider extends LanguageProvider {
         add(ModItems.SPATULA.get(), "Spatula");
         add(ModItems.JAM_BOTTLE_EMPTY.get(), "Empty Jam Bottle");
         ModJams.JAMS.values().forEach(jam -> {
-            add("jam." + jam.namespace() + "." + jam.path(), jam.name("en_us"));
+            add(jam.translationKey(), jam.name("en_us"));
             add(ModItems.JAM_BOTTLE_ITEMS.get(jam.id()).get(), jam.name("en_us") + " Bottle");
             add(ModItems.JAM_SPATULA_ITEMS.get(jam.id()).get(), "Spatula with " + jam.name("en_us"));
         });

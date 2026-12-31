@@ -56,15 +56,8 @@ public class ClientEvents {
         Item[] spatulas = ModItems.JAM_SPATULA_ITEMS.values().stream()
                 .map(ro -> (Item) ro.get())
                 .toArray(Item[]::new);
-        if (spatulas.length == 0) {
-            return;
-        }
-        Minecraft.getInstance().getItemColors().register((stack, tintIndex) -> {
-            if (tintIndex == 1 && stack.getItem() instanceof JamSpatulaItem spatula) {
-                return spatula.getJam().color();
-            }
-            return 0xFFFFFF;
-        }, spatulas);
+        Minecraft.getInstance().getItemColors().register((stack, tintIndex) ->
+                tintIndex == 1 ? ((JamSpatulaItem) stack.getItem()).getJam().color() : 0xFFFFFF, spatulas);
     }
 
     @SubscribeEvent

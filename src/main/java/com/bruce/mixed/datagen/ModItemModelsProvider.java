@@ -53,12 +53,11 @@ public class ModItemModelsProvider extends ItemModelProvider {
         basicItem(ModItems.DURIAN_SIGN.get());
         basicItem(ModItems.DURIAN_HANGING_SIGN.get());
         //抹刀 & 果酱瓶
-        withExistingParent("spatula", mcLoc("item/handheld"))
-                .texture("layer0", modLoc("item/spatula"));
+        handheldItem(ModItems.SPATULA);
         withExistingParent(ModItems.JAM_BOTTLE_EMPTY.getId().getPath(), mcLoc("item/generated"))
                 .texture("layer0", modLoc("item/jam/jam_bottle_empty"));
         ModJams.JAMS.values().forEach(jam -> {
-            withExistingParent(jam.bottleItemName(), mcLoc("item/generated"))
+            withExistingParent(jam.bottleName(), mcLoc("item/generated"))
                     .texture("layer0", jam.itemTexture());
             //带果酱的抹刀：layer0 抹刀本体，layer1 果酱叠加层（由 ItemColor 按果酱颜色染色）
             withExistingParent(jam.spatulaItemName(), mcLoc("item/handheld"))
@@ -84,11 +83,6 @@ public class ModItemModelsProvider extends ItemModelProvider {
     private <T extends Block> void fenceItem(RegistryObject<T> block, RegistryObject<Block> base) {
         this.withExistingParent(block.getId().getPath(), mcLoc("block/fence_inventory"))
                 .texture("texture", ResourceLocation.fromNamespaceAndPath(MixedDelight.MOD_ID,
-                        "block/" + base.getId().getPath()));
-    }
-    private <T extends Block> void wallItem(RegistryObject<T> block, RegistryObject<Block> base) {
-        this.withExistingParent(block.getId().getPath(), mcLoc("block/wall_inventory"))
-                .texture("wall", ResourceLocation.fromNamespaceAndPath(MixedDelight.MOD_ID,
                         "block/" + base.getId().getPath()));
     }
     private <T extends Item> ItemModelBuilder handheldItem(RegistryObject<T> item) {

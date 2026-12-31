@@ -50,8 +50,6 @@ public class ModItemTagsProvider extends ItemTagsProvider {
                 .add(Item.byBlock(ModBlocks.DURIAN_PLANKS_SLAB.get()));
         tag(ItemTags.FENCE_GATES)
                 .add(Item.byBlock(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get()));
-        tag(ItemTags.FENCE_GATES)
-                .add(Item.byBlock(ModBlocks.DURIAN_PLANKS_FENCE_GATE.get()));
         tag(ItemTags.FENCES)
                 .add(Item.byBlock(ModBlocks.DURIAN_PLANKS_FENCE.get()));
         tag(ItemTags.WOODEN_FENCES)

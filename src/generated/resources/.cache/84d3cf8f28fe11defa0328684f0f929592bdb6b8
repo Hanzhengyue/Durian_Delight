@@ -1,4 +1,4 @@
-// 1.20.1	2026-12-31T14:16:55.3016385	Block States: mixed_delight
+// 1.20.1	2026-12-31T15:21:27.1614088	Block States: mixed_delight
 9fc56f0bfb9fe4d5c72f328298d83e07ca3911ee assets/mixed_delight/blockstates/curd_barrel_fluid.json
 9efed9b0753ac6e3e18a988e702977609586f249 assets/mixed_delight/blockstates/curd_barrel_solid.json
 3f6aacea6a316a06f57c19e09afe59d6cb505c04 assets/mixed_delight/blockstates/durian_hanging_sign.json
@@ -18,6 +18,7 @@ b21003843fb3b60bf8d3d2baa3fed78c8f8653f2 assets/mixed_delight/blockstates/durian
 3f6aacea6a316a06f57c19e09afe59d6cb505c04 assets/mixed_delight/blockstates/durian_wall_hanging_sign.json
 465a2e36d4635e2b04c4ed0542e0597ad11efb52 assets/mixed_delight/blockstates/durian_wall_sign.json
 ccf0c5f8829bc2d3f9929fa15e5349903511f7e1 assets/mixed_delight/blockstates/durian_wood.json
+1af6bf0222e93a2a98cd26e2b26ef76b93c18fa7 assets/mixed_delight/blockstates/jam_bottle_apple.json
 bdb611c9bef4573f93e26ff9b5154a94632a6546 assets/mixed_delight/blockstates/jam_bottle_durian.json
 701da91d30bc26c193078d6d9edd92d8c23ef180 assets/mixed_delight/blockstates/jam_bottle_empty.json
 b399aeaa0794c8a8b57651247e4640a65451a866 assets/mixed_delight/blockstates/stripped_durian_log.json
