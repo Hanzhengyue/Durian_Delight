@@ -1,0 +1,22 @@
+{
+  "type": "mixed_delight:oven",
+  "ingredients": [
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "item": "mixed_delight:mozzarella_cheese_slice"
+    },
+    {
+      "item": "mixed_delight:raw_pizza_crust"
+    }
+  ],
+  "result": {
+    "item": "mixed_delight:durian_pizza",
+    "count": 1
+  },
+  "cookingtime": 240
+}

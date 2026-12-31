@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "mixed_delight:durian_fruit"
+    },
+    "title": {
+      "translate": "advancements.mixed_delight.root.title"
+    },
+    "description": {
+      "translate": "advancements.mixed_delight.root.description"
+    },
+    "background": "mixed_delight:textures/gui/advancements/backgrounds/durian_advancement.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent":  "mixed_delight:durian_root",
+  "display": {
+    "icon": {
+      "item": "mixed_delight:durian_log"
+    },
+    "title": {
+      "translate": "advancements.mixed_delight.get_durian_log.title"
+    },
+    "description": {
+      "translate": "advancements.mixed_delight.get_durian_log.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_durian_flesh": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mixed_delight:durian_log"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

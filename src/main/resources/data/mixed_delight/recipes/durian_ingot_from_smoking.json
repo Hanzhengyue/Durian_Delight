@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "cookingtime": 250,
+  "experience": 7,
+  "ingredient": {
+    "item": "mixed_delight:raw_durian_ingot"
+  },
+  "result": "mixed_delight:durian_ingot"
+}

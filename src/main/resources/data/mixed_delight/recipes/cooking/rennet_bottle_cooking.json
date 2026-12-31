@@ -1,0 +1,14 @@
+{
+  "type": "farmersdelight:cooking",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredients": [
+    {
+     "item": "mixed_delight:cow_stomach"
+    }
+  ],
+  "recipe_book_tab": "misc",
+  "result": {
+    "item": "mixed_delight:rennet_bottle"
+  }
+}

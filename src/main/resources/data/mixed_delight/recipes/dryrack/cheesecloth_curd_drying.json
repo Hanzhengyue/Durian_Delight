@@ -1,0 +1,10 @@
+{
+  "type": "mixed_delight:drying",
+  "ingredient": {
+    "item": "mixed_delight:cheesecloth_wrapped_curd"
+  },
+  "result": {
+    "item": "mixed_delight:dried_curd"
+  },
+  "drying_time": 2400
+}

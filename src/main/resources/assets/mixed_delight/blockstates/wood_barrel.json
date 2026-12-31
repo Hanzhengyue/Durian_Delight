@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "stage=0": { "model": "mixed_delight:block/barrel_empty" },
+    "stage=1": { "model": "mixed_delight:block/barrel_empty" },
+    "stage=2": { "model": "mixed_delight:block/barrel_empty" },
+    "stage=3": { "model": "mixed_delight:block/barrel_empty" }
+  }
+}

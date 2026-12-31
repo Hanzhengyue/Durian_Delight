@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mixed_delight:durian_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "farmersdelight:iron_knife"
+  },
+  "addition": {
+    "item": "mixed_delight:durian_ingot"
+  },
+  "result": {
+    "item": "mixed_delight:durian_knife"
+  }
+}

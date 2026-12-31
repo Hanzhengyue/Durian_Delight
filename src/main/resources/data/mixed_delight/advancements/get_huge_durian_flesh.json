@@ -1,0 +1,32 @@
+{
+  "parent":  "mixed_delight:durian_root",
+  "display": {
+    "icon": {
+      "item": "mixed_delight:huge_durian_flesh"
+    },
+    "title": {
+      "translate": "advancements.mixed_delight.get_huge_durian_flesh.title"
+    },
+    "description": {
+      "translate": "advancements.mixed_delight.get_huge_durian_flesh.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_durian_flesh": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "mixed_delight:huge_durian_flesh"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

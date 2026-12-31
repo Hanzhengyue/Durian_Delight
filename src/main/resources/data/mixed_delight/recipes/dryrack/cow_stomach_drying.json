@@ -1,0 +1,10 @@
+{
+  "type": "mixed_delight:drying",
+  "ingredient": {
+    "item": "mixed_delight:cow_stomach"
+  },
+  "result": {
+    "item": "mixed_delight:dried_cow_stomach"
+  },
+  "drying_time": 2400
+}

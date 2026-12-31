@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "mixed_delight:block/jam/jam_bottle_empty",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "mixed_delight:block/jam/jam_bottle_empty"
+    },
+    "facing=south": {
+      "model": "mixed_delight:block/jam/jam_bottle_empty",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mixed_delight:block/jam/jam_bottle_empty",
+      "y": 270
+    }
+  }
+}

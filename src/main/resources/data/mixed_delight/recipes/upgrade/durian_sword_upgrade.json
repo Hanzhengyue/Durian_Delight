@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "mixed_delight:durian_upgrade_smithing_template"
+  },
+  "base": {
+    "item": "minecraft:iron_sword"
+  },
+  "addition": {
+    "item": "mixed_delight:durian_ingot"
+  },
+  "result": {
+    "item": "mixed_delight:durian_sword"
+  }
+}

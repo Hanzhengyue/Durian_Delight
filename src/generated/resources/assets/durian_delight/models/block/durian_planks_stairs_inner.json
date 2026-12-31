@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "durian_delight:block/durian_planks",
-    "side": "durian_delight:block/durian_planks",
-    "top": "durian_delight:block/durian_planks"
-  }
-}

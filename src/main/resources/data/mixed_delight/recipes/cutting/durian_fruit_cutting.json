@@ -1,0 +1,33 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "mixed_delight:durian_fruit"
+    }
+  ],
+  "result": [
+    {
+      "item": "mixed_delight:durian_flesh"
+    },
+    {
+      "chance": 0.2,
+      "item":"mixed_delight:durian_flesh"
+    },
+    {
+      "item": "mixed_delight:durian_shell"
+    },
+    {
+      "chance": 0.05,
+      "item":"mixed_delight:huge_durian_flesh"
+    }
+  ],
+  "tool": [
+    {
+      "type": "farmersdelight:tool_action",
+      "action": "knife_dig"
+    },
+    {
+      "tag": "forge:tools/knives"
+    }
+  ]
+}

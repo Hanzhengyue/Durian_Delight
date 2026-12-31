@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_bottom_top",
-  "textures": {
-    "bottom": "durian_delight:block/crate_bottom",
-    "side": "durian_delight:block/durian_crate_side",
-    "top": "durian_delight:block/durian_crate_top"
-  }
-}

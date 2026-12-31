@@ -1,0 +1,12 @@
+{
+  "names": {
+    "en_us": "Durian Jam",
+    "zh_cn": "榴莲果酱"
+  },
+  "color": "#F1C350",
+  "portions": 4,
+  "jam_texture": "mixed_delight:block/jam/jam_durian",
+  "label_texture": "mixed_delight:block/jam/label_durian",
+  "bottle_texture": "mixed_delight:block/jam/jam_bottle",
+  "item_texture": "mixed_delight:item/jam/jam_bottle_durian"
+}
